@@ -24,7 +24,7 @@ DynaiSpace adalah aplikasi Flutter untuk Windows dan Android. Modul yang sudah a
 
 - **Work Reports / Inspeksi** — laporan inspeksi dengan foto, grid PDF A4, dan tanda tangan digital (TTD/stempel).
 - **SLA Evidence** — evidence bulanan dengan 11 point tetap, upload foto (pilih file, paste, drag & drop), dan PDF siap cetak.
-- **Workspace** — beranda dengan `+ New`, recent work dari data nyata, master data (unit, lokasi, PIC, staff), verifikasi dokumen, dan tema Light/Dark/System.
+- **Workspace** — beranda dengan `+ New`, recent work dari data nyata, master data (unit, lokasi, PIC, staff), verifikasi dokumen, tema Light/Dark/System, dan pilihan bahasa **Indonesia / English**.
 
 Modul **Projects**, **Tasks**, **Documents**, dan **Dynai AI** saat ini ditandai *coming soon*.
 
